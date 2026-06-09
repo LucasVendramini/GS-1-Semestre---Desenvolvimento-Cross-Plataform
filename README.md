@@ -67,7 +67,7 @@ A terceira aba da navegação consolida as instruções e planos de evacuação 
 
 ## 🎥 Pitch do Projeto
 Assista ao vídeo pitch de apresentação do AegisOrbit com a explicação da Global Solution:
-* [**Link do Vídeo Pitch no YouTube / Drive**]
+* [(https://youtu.be/couV5j9pcKk?feature=shared)]
 
 ---
 *Desenvolvido para a Global Solution.*
